@@ -1,1 +1,1 @@
-< h1 > this is debug class to solve the error in your code < /h1>
+//add new feature -button
